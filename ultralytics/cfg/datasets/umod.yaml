@@ -1,0 +1,29 @@
+# Ultralytics YOLO 🚀, AGPL-3.0 license
+# COCO8 dataset (first 8 images from COCO train2017) by Ultralytics
+# Documentation: https://docs.ultralytics.com/datasets/detect/coco8/
+# Example usage: yolo train data=coco8.yaml
+# parent
+# ├── ultralytics
+# └── datasets
+#     └── coco8  ← downloads here (1 MB)
+
+# Train/val/test sets as 1) dir: path/to/imgs, 2) file: path/to/imgs.txt, or 3) list: [path/to/imgs1, path/to/imgs2, ..]
+#path: /data/liaohuan/data/DroneVehicle_obb_remove_white # dataset root dir
+path: /data/liaohuan/data/ATR-UMOD
+train: images/visible/train # train images (relative to 'path') 4 images
+val: images/visible/val # val images (relative to 'path') 4 images
+# val: /home/mjy/ultralytics/datasets/OBB/images/test
+
+# Classes
+names:
+  0: car
+  1: suv
+  2: bus
+  3: van
+  4: freight_car
+  5: truck
+  6: motorcycle
+  7: trailer
+  8: excavator
+  9: crane
+  10: tank_truck
